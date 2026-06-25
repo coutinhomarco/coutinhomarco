@@ -1,7 +1,7 @@
 # coutinhomarco
 Hi! I'm a developer and enthusiast of cloud technologies. You can reach me at:
 
-    Email: contato@coutinhomar.co
+    Email: contato@coutinhomarco.dev
 
 ## Notes
 
