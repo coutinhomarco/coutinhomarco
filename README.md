@@ -1,5 +1,4 @@
 # coutinhomarco
-oc_sk_16431bad0fc9_C_gZF8rGBhMx5qb7pgK_7VQ8uqdpYAuY
 Hi! I'm a developer and enthusiast of cloud technologies. You can reach me at:
 
     Email: contato@coutinhomarco.dev
